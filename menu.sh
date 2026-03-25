@@ -16,7 +16,6 @@ if [ "$1" = "-d" ]; then
     exit 0
 fi
 
-
 #--------------------------------valida la variable filename que este declarada--------------------------------
 
 if [ -z "$FILENAME" ]; then
@@ -51,6 +50,7 @@ case $opcion in
         ;;
 
 2)clear
+#------------------------------corre los procesos ------------------------------
 	bash "$HOME/EPNro1/consolidar.sh"  & 
 	echo "se procesaron los datos"	
 	;;
@@ -78,7 +78,7 @@ case $opcion in
 	
 *)clear
 #------------------opcion no valida------------------
-	echo"esta opcion no es valida"
+	echo "esta opcion no es valida"
 	;;
 
 esac
